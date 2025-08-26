@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment1,2&3</title>
+
+</head>
+
+<body>
+
+    <h1 class="my_title" id="title">Hello World!</h1>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni debitis recusandae esse natus porro molestiae ad
+        itaque est omnis possimus, corporis sed tenetur, sint distinctio eveniet vero repudiandae sunt reprehenderit?
+    </p>
+
+    <p class="paragraph">Para 1</p>
+    <p class="paragraph">Para 2</p>
+
+    <div class="box">Div 1</div>
+    <div class="box">Div 2</div>
+
+    <div id="box_container">Container
+        <div id="removeMe">Soon to be removed</div>
+        <div id="replaceMe">Soon to be replaced</div>
+
+        <img id="myImg" src="./images/image1.png" width="200">
+        <span id="getAttribute"></span>
+    </div>
+
+
+
+    <script>
+        let my_title = document.getElementById("title");
+        title.textContent = "Hello Everyone!";
+
+        console.log(my_title);
+
+        let para = document.getElementsByClassName("paragraph");
+
+        for (let i = 0; i < para.length; i++) {
+            para[i].style.color = "red";
+            para[i].style.backgroundColor = "green";
+        }
+        console.log(para.length);
+
+        let divNo = document.querySelectorAll("div");
+        console.log(divNo.length);
+
+
+        let div = document.querySelector(".box");
+        div.textContent = "Hello Div";
+
+        let divs = document.querySelectorAll(".box");
+        divs.forEach(function (div) {
+            div.style.borderStyle = "solid";
+        })
+
+
+        let paragraph = document.createElement("p");
+        paragraph.textContent = "This is a paragraph";
+        document.body.appendChild(paragraph);
+
+        let box_container = document.getElementById("box_container");
+        let newDiv = document.createElement("div");
+        newDiv.textContent = "New Box";
+        box_container.appendChild(newDiv);
+
+        let itemToRemove = document.getElementById("removeMe");
+        box_container.removeChild(itemToRemove);
+
+        let itemToReplace = document.getElementById("replaceMe");
+        replacement = document.createElement("div");
+        itemToReplace.textContent = "It has been replaced";
+        itemToReplace = replacement;
+        replaceMe.replaceChild = (replacement);
+
+        let getImage = document.getElementById("myImg");
+        getImage.setAttribute("width", "200");
+        getImage.setAttribute("src", "images/image2.png");
+
+        let imageAttribute = getImage.getAttribute("src");
+        let getAttribute = document.getElementById("getAttribute");
+        getAttribute.textContent = imageAttribute;
+    </script>
+
+</body>
+
+</html>
